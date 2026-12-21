@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>DURSI 乳酸菌细分市场分析 · Amazon.co.jp</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f3; --surface:#ffffff; --surface2:#eef3ee; --ink:#14201a; --muted:#5c6b62;
+  --line:#dce5dc; --teal:#0e6b4f; --teal2:#159a6c; --amber:#d98a1f; --red:#c0392b; --blue:#2b6cb0;
+  --teal-soft:#e2f1e9; --amber-soft:#fbf0dc; --red-soft:#fbe9e7;
+  --shadow:0 10px 34px rgba(20,50,35,.08);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0d1511;--surface:#16201a;--surface2:#1c2a21;--ink:#e8f0ea;--muted:#9db3a6;--line:#2a3a30;
+  --teal:#3ecf97;--teal2:#2eb37f;--amber:#f0b45a;--red:#ff8a7a;--blue:#7ab5e8;
+  --teal-soft:#173328;--amber-soft:#33270f;--red-soft:#3a1d19;--shadow:0 10px 34px rgba(0,0,0,.35)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans SC","Noto Sans JP",-apple-system,"PingFang SC","Hiragino Sans",sans-serif;
+  line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.jp{font-family:"Noto Sans JP","Noto Sans SC",sans-serif}
+.num{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px 72px}
+a{color:var(--teal)}
+button{min-height:40px;cursor:pointer;font:inherit}
+
+/* hero */
+.hero{padding:44px 0 8px}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;background:var(--teal-soft);color:var(--teal);
+  font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px}
+h1{font-size:clamp(30px,5.2vw,52px);line-height:1.18;margin:18px 0 12px;font-weight:900;letter-spacing:-.01em}
+h1 .hl{color:var(--teal)}
+.lede{font-size:clamp(16px,2.2vw,19px);color:var(--muted);max-width:820px;margin:0}
+.verdict{margin-top:26px;background:linear-gradient(135deg,var(--teal) 0%,#0a4d38 100%);color:#fff;
+  border-radius:22px;padding:28px 30px;box-shadow:var(--shadow)}
+@media(prefers-color-scheme:dark){.verdict{background:linear-gradient(135deg,#145c42,#0b3527)}}
+.verdict .v-label{font-size:13px;font-weight:700;letter-spacing:.14em;opacity:.85}
+.verdict .v-main{font-size:clamp(21px,3.4vw,30px);font-weight:900;line-height:1.4;margin:8px 0 10px}
+.verdict p{margin:0;opacity:.92;font-size:15px;max-width:880px}
+.v-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.v-chips span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:7px 14px;border-radius:999px;font-size:14px;font-weight:600}
+
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px}
+.kpi .k-v{font-size:clamp(22px,3vw,30px);font-weight:900;line-height:1.15}
+.kpi .k-v small{font-size:14px;font-weight:700;color:var(--muted)}
+.kpi .k-l{font-size:13px;color:var(--muted);margin-top:6px;line-height:1.5}
+.kpi.warn .k-v{color:var(--red)} .kpi.good .k-v{color:var(--teal)} .kpi.amber .k-v{color:var(--amber)}
+
+.caliber{margin-top:16px;background:var(--amber-soft);border:1px solid var(--line);border-radius:14px;
+  padding:14px 18px;font-size:13.5px;color:var(--muted)}
+.caliber b{color:var(--ink)}
+
+nav.toc{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(12px);margin:28px -20px 0;padding:10px 20px;border-bottom:1px solid var(--line);
+  display:flex;gap:8px;flex-wrap:wrap}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--muted);font-size:14px;font-weight:600;
+  padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);min-height:36px;display:inline-flex;align-items:center}
+nav.toc a:hover{color:var(--teal);border-color:var(--teal)}
+
+section{margin-top:52px}
+.sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.sec-no{font-family:"IBM Plex Mono",monospace;color:var(--teal);font-weight:600;font-size:15px}
+h2{font-size:clamp(23px,3.4vw,32px);font-weight:900;margin:0;line-height:1.3}
+.sec-sub{color:var(--muted);margin:6px 0 20px;max-width:860px;font-size:15px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+h3{font-size:17px;font-weight:800;margin:0 0 10px}
+p{margin:0 0 10px} .small{font-size:13.5px;color:var(--muted)}
+ul.tight{margin:6px 0;padding-left:20px} ul.tight li{margin:5px 0}
+
+/* conclusion list */
+.concl{display:grid;gap:14px}
+.concl-item{display:grid;grid-template-columns:52px 1fr;gap:16px;background:var(--surface);
+  border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.concl-item .no{width:44px;height:44px;border-radius:14px;background:var(--teal-soft);color:var(--teal);
+  display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px}
+.concl-item.avoid .no{background:var(--red-soft);color:var(--red)}
+.concl-item h3{margin-bottom:4px}
+.concl-item p{color:var(--muted);font-size:14.5px;margin:0}
+.concl-item p b{color:var(--ink)}
+
+/* bars */
+.bar-row{display:grid;grid-template-columns:170px 1fr 92px;gap:12px;align-items:center;padding:7px 0;font-size:14px}
+.bar-row .bl{font-weight:600;text-align:right}
+.bar-track{height:20px;background:var(--surface2);border-radius:7px;overflow:hidden}
+.bar-fill{height:100%;border-radius:7px;background:var(--teal2);min-width:3px}
+.bar-fill.amber{background:var(--amber)} .bar-fill.red{background:var(--red)} .bar-fill.blue{background:var(--blue)}
+.bar-row .bv{font-family:"IBM Plex Mono",monospace;font-size:13.5px;color:var(--muted)}
+.stack{display:flex;height:44px;border-radius:12px;overflow:hidden;margin:12px 0 8px}
+.stack div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:12.5px;font-weight:700;padding:0 4px;text-align:center;line-height:1.25}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;vertical-align:-1px}
+
+/* keyword explorer */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.filters button{border:1px solid var(--line);background:var(--surface);color:var(--muted);
+  border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px}
+.filters button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.kw-head,.kw-row{display:grid;grid-template-columns:1.5fr 1.6fr .8fr .9fr .9fr;gap:12px;align-items:center}
+.kw-head{font-size:12.5px;color:var(--muted);font-weight:700;padding:0 14px 8px}
+.kw-row{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px;font-size:14px}
+.kw-row.hot{border-color:var(--teal);background:var(--teal-soft)}
+.kw-name{font-weight:700}
+.kw-name .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 8px;border-radius:999px;margin-left:6px;vertical-align:1px}
+.tag.good{background:var(--teal);color:#fff}.tag.bad{background:var(--red-soft);color:var(--red)}
+.tag.mid{background:var(--amber-soft);color:var(--amber)}
+.kw-bar{display:flex;align-items:center;gap:10px}
+.kw-bar .bar-track{flex:1;height:14px}
+.kw-bar .num{font-size:13px;min-width:58px}
+.ppc{font-family:"IBM Plex Mono",monospace;font-weight:600}
+.ppc.cheap{color:var(--teal)} .ppc.exp{color:var(--red)}
+.kw-meta{color:var(--muted);font-size:13px}
+.nodata{font-size:13.5px;color:var(--muted);background:var(--surface2);border-radius:12px;padding:12px 16px;margin-top:12px}
+
+/* category compare */
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cat{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px}
+.cat.pick{border:2px solid var(--teal)}
+.cat .c-tag{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
+.cat.pick .c-tag{color:var(--teal)} .cat.no .c-tag{color:var(--red)}
+.cat h3{font-size:19px;margin:6px 0 2px}
+.cat .c-big{font-size:28px;font-weight:900;margin:12px 0 2px}
+.cat dl{margin:14px 0 0;display:grid;grid-template-columns:1fr auto;gap:7px 12px;font-size:13.5px}
+.cat dt{color:var(--muted)} .cat dd{margin:0;font-family:"IBM Plex Mono",monospace;font-weight:600;text-align:right}
+
+/* matrix */
+.matrix{display:grid;gap:10px}
+.m-row{display:grid;grid-template-columns:230px 1fr 1fr 120px;gap:16px;align-items:center;
+  background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px;font-size:14px}
+.m-row .m-name{font-weight:800}
+.m-row .m-cell{color:var(--muted);font-size:13.5px}
+.judge{text-align:center;font-weight:800;font-size:13.5px;padding:8px 6px;border-radius:10px}
+.judge.go{background:var(--teal-soft);color:var(--teal)}
+.judge.no{background:var(--red-soft);color:var(--red)}
+.judge.mid{background:var(--amber-soft);color:var(--amber)}
+
+/* spec / calculator */
+.spec{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}
+.spec table{width:100%;border-collapse:collapse;font-size:14.5px}
+.spec td{padding:11px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+.spec td:first-child{color:var(--muted);width:118px;font-weight:600}
+.spec tr:last-child td{border-bottom:none}
+.calc label{display:block;font-size:13.5px;font-weight:700;color:var(--muted);margin:14px 0 6px}
+.calc input[type=range]{width:100%;accent-color:var(--teal);height:36px}
+.calc .out{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.calc .out div{background:var(--surface2);border-radius:14px;padding:14px}
+.calc .out .ov{font-size:24px;font-weight:900}
+.calc .out .ol{font-size:12.5px;color:var(--muted)}
+.preset{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.preset button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:600;color:var(--muted)}
+.preset button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+
+.risk{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+footer{margin-top:60px;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:13px}
+
+/* competitors */
+.seg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.seg{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px}
+.seg .s-tag{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--teal)}
+.seg h3{font-size:20px;margin:6px 0 2px}
+.seg .s-big{font-size:27px;font-weight:900;margin:10px 0 2px}
+.seg dl{margin:14px 0 0;display:grid;grid-template-columns:1fr auto;gap:7px 12px;font-size:13.5px}
+.seg dt{color:var(--muted)} .seg dd{margin:0;font-family:"IBM Plex Mono",monospace;font-weight:600;text-align:right}
+.seg p{font-size:13.5px;color:var(--muted);margin-top:14px}
+.finding{margin-top:16px;background:var(--amber-soft);border:1px solid var(--line);border-radius:16px;padding:18px 20px;font-size:14.5px}
+.finding b{color:var(--ink)}
+.comp-grid{display:grid;gap:16px;margin-top:16px}
+.comp{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow)}
+.comp.focus{border:2px solid var(--amber)}
+.comp-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
+.comp-head .rank{font-family:"IBM Plex Mono",monospace;font-weight:600;color:var(--teal);font-size:14px}
+.badge{font-size:11.5px;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--surface2);color:var(--muted)}
+.badge.new{background:var(--amber);color:#fff}.badge.good{background:var(--teal-soft);color:var(--teal)}
+.badge.bad{background:var(--red-soft);color:var(--red)}.badge.mid{background:var(--amber-soft);color:var(--amber)}
+.comp h3{font-size:20px;margin:2px 0 4px}
+.comp .asin{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted)}
+.comp-stats{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:16px 0}
+.comp-stats div{background:var(--surface2);border-radius:12px;padding:10px 12px}
+.comp-stats .cv{font-size:17px;font-weight:900;line-height:1.25}
+.comp-stats .cl{font-size:11.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.comp-cols{display:grid;grid-template-columns:1.25fr .75fr;gap:20px}
+.comp-cols h4{font-size:13px;font-weight:800;color:var(--muted);margin:0 0 6px;letter-spacing:.04em}
+.comp-cols p,.comp-cols li{font-size:14px}
+.comp-cols p{color:var(--muted)} .comp-cols p b,.comp-cols li b{color:var(--ink)}
+.takeaway{margin-top:14px;background:var(--teal-soft);border-radius:12px;padding:13px 16px;font-size:14px}
+.takeaway.warn{background:var(--red-soft)}
+.trend{display:flex;align-items:flex-end;gap:4px;height:74px;margin:8px 0 4px}
+.trend div{flex:1;background:var(--teal2);border-radius:4px 4px 0 0;min-height:3px;position:relative}
+.trend div.down{background:var(--amber)} .trend div.bad{background:var(--red)}
+.trend-x{display:flex;gap:4px;font-size:10.5px;color:var(--muted);font-family:"IBM Plex Mono",monospace}
+.trend-x span{flex:1;text-align:center}
+@media(max-width:860px){
+  .seg-grid,.comp-cols{grid-template-columns:1fr}
+  .comp-stats{grid-template-columns:repeat(3,1fr)}
+  .comp{padding:18px}
+}
+@media(max-width:860px){
+  .kpis{grid-template-columns:1fr 1fr}
+  .grid2,.grid3,.cat-grid,.spec,.risk{grid-template-columns:1fr}
+  .bar-row{grid-template-columns:118px 1fr 74px}
+  .m-row{grid-template-columns:1fr;gap:6px}
+  .judge{text-align:left;padding:6px 12px;justify-self:start}
+  .kw-head{display:none}
+  .kw-row{grid-template-columns:1fr auto;grid-template-areas:"name ppc" "bar bar" "meta meta";row-gap:8px}
+  .kw-name{grid-area:name}.kw-bar{grid-area:bar}.kw-ppc{grid-area:ppc;text-align:right}
+  .kw-rate{grid-area:meta}.kw-prod{display:none}
+  .concl-item{grid-template-columns:1fr;gap:10px}
+  .card{padding:18px}
+  .verdict{padding:22px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <span class="eyebrow">DURSI 新品选品 · Amazon.co.jp · 2026-12-21</span>
+  <h1>肠道健康是日亚保健品最大的池子之一，<br>但 DURSI 的切口不在<span class="hl">「乳酸菌」大词</span></h1>
+  <p class="lede">主战场被 OTC 整腸剤（整肠药）制药大牌占死；保健品侧乳酸菌类目有缝，缝在<strong>酪酸菌轴的中高价复方</strong>——竞价最便宜、购买率高于大盘、且与 DURSI「配合量全公开」的既有打法同构。</p>
+
+  <div class="verdict">
+    <div class="v-label">推荐定位 · 结论先行</div>
+    <div class="v-main"><span class="jp">酪酸菌 × ビフィズス菌（双歧杆菌）× 食物繊維（膳食纤维）</span> 合生元型复方胶囊，菌株与菌数全公开</div>
+    <p>耐酸性／腸溶性カプセル（肠溶胶囊），1 日 2 粒、30 日分 60 粒，与现有三品同规格；定价 ¥3,980–4,980，不与低价大字报玩家正面比价，把「全公开」语言平移到菌数这个行业最爱玩数字游戏的领域。</p>
+    <div class="v-chips">
+      <span>定价 ¥3,980–4,980</span><span>酪酸菌精准竞价 ¥81</span><span>菌株＋菌数＋口径三公开</span><span>GMP 日本制</span>
+    </div>
+  </div>
+
+  <div class="kpis">
+    <div class="kpi"><div class="k-v num">¥4.47<small> 亿</small></div><div class="k-l">乳酸菌类目（保健品）近 30 天样本销售额，样本月销 14.92 万件</div></div>
+    <div class="kpi good"><div class="k-v num">58.2<small>%</small></div><div class="k-l">品牌集中度——明显低于 OTC 的 97.4% 与同级类目均值 83.6%，新品销量占比 4.3%，有缝</div></div>
+    <div class="kpi warn"><div class="k-v num">−17<small>%</small></div><div class="k-l">「乳酸菌 サプリ」月搜 2026 年 1–11 月均 13,530 vs 2024 年均 16,580，需求在降温</div></div>
+    <div class="kpi amber"><div class="k-v num">37.7<small>%</small></div><div class="k-l">单品牌悩み解決ラボ（ビフィラル）占类目销量——头部已被一个 D2C 玩家占住</div></div>
+  </div>
+
+  <div class="caliber"><b>口径声明（全文适用）</b>：全部数字来自卖家精灵 MCP（JP 站，2026-12-21，两轮共扣 27 次调用；第二轮为竞品深挖），为<strong>第三方样本估算，不是 Amazon 官方全量</strong>。关键词为最新归档月快照（2026-11）；类目报告为近 30 天窗口（2026-11-22～12-21，样本 300／186／155 个商品）；价格为数据库快照价、滞后前台；月销量为样本模型估算。跨类目比较只看量级与结构。</div>
+</header>
+
+<nav class="toc" aria-label="目录">
+  <a href="#conclusions">五条结论</a><a href="#keywords">关键词与竞价</a><a href="#categories">类目格局</a>
+  <a href="#inside">类目内部结构</a><a href="#segments">细分赛道</a><a href="#competitors">竞品深挖</a><a href="#recommend">选品建议</a>
+  <a href="#calc">广告测算</a><a href="#risks">风险与合规</a>
+</nav>
+
+<section id="conclusions">
+  <div class="sec-head"><span class="sec-no">01</span><h2>五条结论</h2></div>
+  <p class="sec-sub">先说判断，证据在后面各节。</p>
+  <div class="concl">
+    <div class="concl-item avoid"><div class="no">1</div><div>
+      <h3>真正的量在 OTC 整腸剤，那是制药大牌的正面战场</h3>
+      <p><span class="jp">整腸剤</span>月搜 <b class="num">43,434</b>，品牌词<span class="jp">ビオスリー 76,503、ビオフェルミン 70,629</span>；OTC 类目近 30 天样本月销 <b class="num">27.98 万件</b>、销售额约 <b class="num">¥7.19 亿</b>，品牌集中度 <b class="num">97.4%</b>、头部平均评论 <b class="num">6,831 条</b>。DURSI 不要去。</p>
+    </div></div>
+    <div class="concl-item"><div class="no">2</div><div>
+      <h3>保健品侧乳酸菌类目有缝，但头部已被 D2C 玩家占住</h3>
+      <p><span class="jp">プロバイオティクス＞乳酸菌</span>类目商品 <b class="num">2,203 个</b>，样本月销 <b class="num">14.92 万件</b>、销售额约 <b class="num">¥4.47 亿</b>，头部 20 品平均月销 3,093 件、均价 ¥2,904、平均评论 798 条。<span class="jp">悩み解決ラボ（ビフィラル）</span>单品牌占销量 <b class="num">37.7%</b>、销售额 26.1%，打法正是「酪酸菌＋双歧杆菌＋菌数大字报（30億個／4.5兆個）」。</p>
+    </div></div>
+    <div class="concl-item avoid"><div class="no">3</div><div>
+      <h3>需求在降温：存量竞争，不能靠品类红利</h3>
+      <p>「<span class="jp">乳酸菌 サプリ</span>」月搜 2024 年均 <b class="num">16,580</b> → 2025 年均 16,268 → 2026 年 1–11 月均 <b class="num">13,530（−17%）</b>。不是风口，切入必须靠差异化定位。</p>
+    </div></div>
+    <div class="concl-item"><div class="no">4</div><div>
+      <h3>最适合 DURSI 的切口：酪酸菌轴复方胶囊，中高价 ¥3,980–4,980</h3>
+      <p>酪酸菌月搜 <b class="num">6,996</b>、精准 PPC 仅 <b class="num">¥81</b>（核心词里最便宜；<span class="jp">乳酸菌サプリ</span>精准 ¥490、<span class="jp">腸活</span> ¥600）；<span class="jp">酪酸菌サプリ</span>购买率 <b class="num">4.08%</b> 高于大盘；类目 ¥3,500 以上价格带占销售额 <b class="num">40.2%</b>，与 DURSI 现有 ¥4,480–15,800 价格带同构。ビフィラル已验证酪酸菌叙事能卖到月销 1.2 万件量级，但它在 ¥1,200–1,700 低价大字报带，留下了「菌株明示＋配合量全公开＋品质感」的中高价空位。</p>
+    </div></div>
+    <div class="concl-item avoid"><div class="no">5</div><div>
+      <h3>明确避开五块</h3>
+      <p>OTC 整腸剤（评论墙 6,831 条）；免疫ケア（キリン iMUSE プラズマ乳酸菌＋FANCL 双巨头，精准 PPC ¥724）；ロイテリ菌口腔（バイオガイア／美息フローラ占位，含片剂型与胶囊线不合）；子供グミ（评论均值 907、食品安全舆论风险）；女性デリケート单独定位（月搜仅 711，可作副卖点不可作主定位）。</p>
+    </div></div>
+  </div>
+</section>
+
+<section id="keywords">
+  <div class="sec-head"><span class="sec-no">02</span><h2>关键词层：需求在品牌词，洼地在酪酸菌</h2></div>
+  <p class="sec-sub">2026-11 快照。需求结构是「品牌词 ≫ 品类词」：ビオスリー＋ビオフェルミン两品牌词月搜合计 14.7 万，是「乳酸菌 サプリ」的 11 倍——用户心智已被 OTC 品牌教育，保健品侧是在 OTC 的影子下做增量。点筛选看不同词群；条长＝月搜索量，右侧为精准 PPC。</p>
+
+  <div class="filters" id="kwFilters">
+    <button class="on" data-f="all">全部</button>
+    <button data-f="brand">品牌词（OTC）</button>
+    <button data-f="core">核心品类词</button>
+    <button data-f="strain">菌种词</button>
+    <button data-f="niche">人群／场景词</button>
+  </div>
+  <div class="kw-head"><span>关键词</span><span>月搜索量</span><span>精准 PPC</span><span>购买率</span><span>商品数／词均价</span></div>
+  <div id="kwList"></div>
+  <div class="nodata"><b>无数据词</b>（词库未收录，本身即需求信号弱）：<span class="jp">乳酸菌 グミ、乳酸菌 子供、乳酸菌 女性、腸活 女性、乳酸菌 美容、シンバイオティクス、プレバイオティクス、乳酸菌 カプセル、お腹 サプリ、お通じ サプリ</span>。消费者不搜「合生元」，但「菌＋食物繊維／オリゴ糖」的配方叙事在头部标题里高频出现。</div>
+
+  <div class="grid2" style="margin-top:16px">
+    <div class="card">
+      <h3>竞价洼地只有三个</h3>
+      <p class="small" style="margin-bottom:14px">精准 PPC（¥／点击），核心词对比</p>
+      <div id="ppcBars"></div>
+      <p class="small" style="margin-top:12px">酪酸菌（¥81）、<span class="jp">腸内環境</span>（¥64）、<span class="jp">整腸</span>（¥62）最便宜；其中酪酸菌是唯一兼具量（6,996）与购买率（3.64%）的菌种词。<span class="jp">腸内環境</span>量小但便宜，适合词组／宽泛收割；<span class="jp">整腸</span>流量实际指向 OTC 商品（均评论 10,775），保健品承接转化存疑，慎投精准。</p>
+    </div>
+    <div class="card">
+      <h3>为什么必须是中高价</h3>
+      <p>大词精准竞价普遍 <b class="num">¥300–640</b>，对词均价 ¥1,293 的商品意味着广告经济性很差：按购买率 4.36% 粗算，<span class="jp">乳酸菌サプリ</span>精准点击 ¥490，低价品撑不住单均广告成本。</p>
+      <p>¥4,480 价位、Restore 同款打法下，¥81–310 的词才有账可算——这正是中高价定位的必要性，而不是偏好。</p>
+      <h3 style="margin-top:18px">被低估的邻接池：イヌリン（菊粉）</h3>
+      <p>月搜 <b class="num">39,008</b>、购买率 <b class="num">7.28%</b>；<span class="jp">食物繊維 サプリ</span>月搜 7,958。Top50 标题中<span class="jp">オリゴ糖</span>出现 6 个、<span class="jp">食物繊維</span> 5 个、<span class="jp">イヌリン</span> 3 个——作配方成分与广告词，不单独做品（意图是粉末原料）。</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h3>需求趋势：「乳酸菌 サプリ」月搜年均</h3>
+    <div id="trendBars" style="margin-top:10px"></div>
+    <p class="small">2026 年为 1–11 月均。品类在降温，靠定位不靠风口。</p>
+  </div>
+</section>
+
+<section id="categories">
+  <div class="sec-head"><span class="sec-no">03</span><h2>三个相关类目：只有保健品乳酸菌能进</h2></div>
+  <p class="sec-sub">近 30 天样本口径（样本量 300／186／155）；月销与销售额为样本内估算合计、非类目全量外推。</p>
+  <div class="cat-grid">
+    <div class="cat pick">
+      <div class="c-tag">可进入 · 保健品</div>
+      <h3 class="jp">乳酸菌</h3>
+      <div class="c-big num">¥4.47<small style="font-size:15px;color:var(--muted)"> 亿样本销售额</small></div>
+      <dl>
+        <dt>商品数</dt><dd>2,203</dd><dt>样本月销</dt><dd>149,192 件</dd>
+        <dt>均价／均评论</dt><dd>¥3,329 / 228</dd><dt>品牌集中度</dt><dd>58.2%</dd>
+        <dt>头部均月销</dt><dd>3,093 件</dd><dt>头部均价／均评论</dt><dd>¥2,904 / 798</dd>
+        <dt>新品销量占比</dt><dd>4.3%</dd>
+      </dl>
+    </div>
+    <div class="cat no">
+      <div class="c-tag">红海禁区 · OTC 医薬品</div>
+      <h3 class="jp">整腸剤</h3>
+      <div class="c-big num">¥7.19<small style="font-size:15px;color:var(--muted)"> 亿样本销售额</small></div>
+      <dl>
+        <dt>商品数</dt><dd>345</dd><dt>样本月销</dt><dd>279,775 件</dd>
+        <dt>均价／均评论</dt><dd>¥4,403 / 670</dd><dt>品牌集中度</dt><dd>97.4%</dd>
+        <dt>头部均月销</dt><dd>25,954 件</dd><dt>头部均价／均评论</dt><dd>¥2,072 / 6,831</dd>
+        <dt>新品销量占比</dt><dd>0.1%</dd>
+      </dl>
+    </div>
+    <div class="cat">
+      <div class="c-tag">子类目封闭 · 保健品</div>
+      <h3 class="jp">ビフィズス菌（双歧杆菌）</h3>
+      <div class="c-big num">¥1.08<small style="font-size:15px;color:var(--muted)"> 亿样本销售额</small></div>
+      <dl>
+        <dt>商品数</dt><dd>324</dd><dt>样本月销</dt><dd>39,157 件</dd>
+        <dt>均价／均评论</dt><dd>¥5,003 / 128</dd><dt>品牌集中度</dt><dd>81.1%</dd>
+        <dt>头部均月销</dt><dd>2,646 件</dd><dt>头部均价／均评论</dt><dd>¥3,124 / 447</dd>
+        <dt>新品销量占比</dt><dd>0.7%</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="inside">
+  <div class="sec-head"><span class="sec-no">04</span><h2>乳酸菌类目内部：低价走量，中高价拿销售额</h2></div>
+  <p class="sec-sub">Top100 分桶（2026-11）。</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>价格带：¥2,000–3,500 是凹陷带</h3>
+      <p class="small">销售额占比（Top100 样本口径）</p>
+      <div class="stack" role="img" aria-label="销售额占比：1000至2000日元44.0%，2000至3500日元13.5%，3500日元以上40.2%">
+        <div style="width:44%;background:var(--blue)">¥1,000–2,000<br>44.0%</div>
+        <div style="width:13.5%;background:var(--amber)">13.5%</div>
+        <div style="width:40.2%;background:var(--teal2)">¥3,500 以上<br>40.2%</div>
+        <div style="width:2.3%;background:var(--muted)"></div>
+      </div>
+      <div class="legend"><span><i style="background:var(--blue)"></i>销量集中带（销量 61.3%）</span>
+      <span><i style="background:var(--amber)"></i>凹陷带 ¥2,000–3,500（销量 11.9%）</span>
+      <span><i style="background:var(--teal2)"></i>¥3,500–4,000 占 12.9% ＋ ¥4,000 以上 27.3%，商品数占比 27%</span></div>
+      <p style="margin-top:14px">要么低价走量、要么 ¥3,500+ 卖品质，中间价最难受。Top50 中位价 ¥2,007——DURSI 的 ¥3,980–4,980 正落在有真实需求承接的带里。</p>
+    </div>
+    <div class="card">
+      <h3>评论门槛对新品友好，评分天然压在 4.0 出头</h3>
+      <ul class="tight">
+        <li>Top100 中评论 300 条以上商品占 41%、拿走 62.1% 销量；但 <b>50–200 条区间仍有 25.6% 销量</b>。</li>
+        <li>Top50 评论中位数仅 <b class="num">116 条</b>——头部 D2C 靠广告与菌数叙事起量，不靠评论墙（对比 OTC 头部 6,831 条）。<b>100–200 条评论即可进入有效竞争带。</b></li>
+        <li>评分 4.0–4.3 占 44% 商品、51.5% 销量，类目均分 4.1。肠道品体感个体差异大，<b>4.3+ 即可形成口碑优势</b>。</li>
+      </ul>
+      <h3 style="margin-top:16px">头部量级（样本估算）</h3>
+      <ul class="tight">
+        <li>Top1 月销 12,210 件（ビフィラル酪酸菌）；Top10 合计 65,239 件；Top50 合计 106,459 件。</li>
+        <li>ビフィラル一个品牌 4 个 ASIN 占 Top4 全部，月销合计约 4.57 万件——「多 ASIN 矩阵＋菌数大字报＋低价」的 D2C 样本。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h3>品牌销量份额（Top20 品牌，类目共 190 个品牌、180 个卖家，98.3% 日本卖家）</h3>
+    <div id="brandBars" style="margin-top:12px"></div>
+    <p class="small">Top3 合计 49.1%，其余高度分散。悩み解決ラボ品牌均价 ¥1,623（6 个 ASIN）；iMUSE／キリン均价 ¥4,786，是中高价带真实存在的证据，但菌株为キリン专有、免疫叙事进不去。</p>
+  </div>
+
+  <div class="grid3" style="margin-top:16px">
+    <div class="card"><h3 class="jp">ビフィラル（悩み解決ラボ）</h3>
+      <p class="small">酪酸菌 30億個／4.5兆個大字报、¥1,200–1,700 带，<span class="jp">機能性表示食品</span>版（便秘傾向者の便通を改善）已上。证明酪酸菌叙事＋菌数明示成立，且正在向功能性表示升级。</p></div>
+    <div class="card"><h3>女性向小众能做到月销 1,000+</h3>
+      <p class="small">LunaPure デリケートゾーン月销 1,498、フェミチャーム 1,104、ラクトバチルスPremium 妊活 1,010、セレブリスタ ココラクト機能性 1,306——但词量小（デリケートゾーン サプリ月搜 711），靠站内关联与广告词组活着。作副定位／第二款候选。</p></div>
+    <div class="card"><h3>ラクトフェリン系：现成的中高价对标</h3>
+      <p class="small">サンテ研究所（纯度 95%+、275mg、腸溶性カプセル、月销 1,828、¥3,422）是「成分纯度＋配合量全公开」打法的现成样本，与 DURSI 语言同构。</p></div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h3>头部商品打法（Top50 标题词频）</h3>
+    <p class="small jp" style="font-size:14.5px;line-height:2">30日分 25/50（月度装是标配） · ビフィズス 12 · 酪酸菌 10 · 兆個 8 · 機能性表示食品 8 · タブレット 7 · オリゴ糖 6 · ラクトフェリン 6 · ロイテリ 5 · 免疫 5 · 食物繊維 5 · 医師監修 5 · カプセル 4 · グミ 3</p>
+    <p class="small">剂型以錠剤／タブレット与カプセル为主，粉末只在食物繊維系（如サンファイバー）出现。</p>
+  </div>
+</section>
+
+<section id="segments">
+  <div class="sec-head"><span class="sec-no">05</span><h2>细分赛道拆解</h2></div>
+  <p class="sec-sub">九个子赛道逐个过：需求信号、供给门槛、判断。</p>
+  <div class="matrix" id="matrix"></div>
+</section>
+
+<section id="competitors">
+  <div class="sec-head"><span class="sec-no">06</span><h2>竞品深挖：前 / 中 / 后 30 段与 ¥3,500+ 五品</h2></div>
+  <p class="sec-sub">按类目销量排名切成三段看画像，再从三段里挑 5 个 ¥3,500 以上产品深挖，优先上架 6 个月以内的新品。口径：销量榜为 2026-11 归档月，价格为当月均价、销量为样本估算；流量词为近 30 天（2026-11-21～12-21）；趋势为父体月销样本估算，2026-12 为未完月、不纳入图表；上架时长以 availableDate／createdTime 较早者为代理，字段缺失时以销量序列首月判断，均为近似。</p>
+
+  <div class="seg-grid">
+    <div class="seg">
+      <div class="s-tag">前 30 · RANK 1–30</div><h3>头部固化，低价统治</h3>
+      <div class="s-big num">91,868<small style="font-size:14px;color:var(--muted)"> 段销量合计（样本）</small></div>
+      <dl><dt>价中位数</dt><dd>¥1,960</dd><dt>评论中位数</dt><dd>122</dd><dt>评分中位数</dt><dd>4.05</dd>
+      <dt>¥3,500+ 占比</dt><dd>10/30 · 33%</dd><dt>6 个月内新品</dt><dd>0</dd></dl>
+      <p>占 1–90 合计销量的 <b>74%</b>。被<span class="jp">悩み解決ラボ</span>（5 ASIN）＋ iMUSE（3）＋<span class="jp">美息フローラ</span>（2）占住，头部无新品、已经固化。</p>
+    </div>
+    <div class="seg">
+      <div class="s-tag">中 30 · RANK 31–60</div><h3>高度分散，没有品牌墙</h3>
+      <div class="s-big num">19,732<small style="font-size:14px;color:var(--muted)"> 段销量合计（样本）</small></div>
+      <dl><dt>价中位数</dt><dd>¥2,016</dd><dt>评论中位数</dt><dd>92</dd><dt>评分中位数</dt><dd>4.05</dd>
+      <dt>¥3,500+ 占比</dt><dd>8/30 · 27%</dd><dt>6 个月内新品</dt><dd>2 · 均 &lt;¥3,500</dd></dl>
+      <p>DHC、<span class="jp">ディアナチュラ</span>、aequalis、DUEN 各 2 个，其余单品。新品为 ELLISS（rank33，¥2,950）与<span class="jp">ムテキッズ</span>（rank46，¥2,487）。</p>
+    </div>
+    <div class="seg">
+      <div class="s-tag">后 30 · RANK 61–90</div><h3>小而美，评分反而最高</h3>
+      <div class="s-big num">12,057<small style="font-size:14px;color:var(--muted)"> 段销量合计（样本）</small></div>
+      <dl><dt>价中位数</dt><dd>¥2,093</dd><dt>评论中位数</dt><dd>78</dd><dt>评分中位数</dt><dd>4.15</dd>
+      <dt>¥3,500+ 占比</dt><dd>7/30 · 23%</dd><dt>6 个月内新品</dt><dd>字段口径 2 · 序列口径 +1</dd></dl>
+      <p>评论门槛随段位下探（122→92→78）。上架字段确认的新品为<span class="jp">万寿YASAKA</span>（rank62，¥1,580）与 NICORIO 新变体（rank66，¥3,433），均 &lt;¥3,500；另有 Svelty（rank78，¥3,850）上架字段缺失、按销量序列 2026-09 起判定为 6 个月内新品（见下重点分析）。</p>
+    </div>
+  </div>
+
+  <div class="finding"><b>关键发现：¥3,500+ 且上架 6 个月内的新品只有 1 例</b>——后 30 的 Svelty（上架字段缺失，按销量序列 2026-09 起判定，见下重点分析；三段卡片的新品计数为上架字段口径，故后 30 实际为字段确认 2 个低价新品＋序列判定 1 个高价新品）；另有 iMUSE 新 ASIN（B0H7R92CCT，¥5,320，rank80，评论 9 条）上架字段缺失、疑似近期新变体，未确认。三段价中位数都在 ¥2,000 上下，¥3,500+ 在每段都是 23–33% 的少数派；中高价带新品供给极少，要么大牌开新变体，要么没人敢进——既是空位信号，也说明冷启动难度被市场用脚投票。</div>
+
+  <div class="comp-grid">
+
+    <article class="comp focus">
+      <div class="comp-head"><span class="rank">RANK 78 · 后30</span><span class="badge new">★ 6 个月内新品 · 重点</span><span class="badge mid">機能性表示食品</span></div>
+      <h3><span class="jp">Svelty 大人の脂肪ぱっくん</span>（成人脂肪管理）</h3>
+      <div class="asin">B0HK3Y9PFJ · ネイチャーラボ（大牌）· 销量序列 2026-09 起 · 无优惠券</div>
+      <div class="comp-stats">
+        <div><div class="cv num">¥3,850</div><div class="cl">11 月均价（快照 ¥3,700）</div></div>
+        <div><div class="cv num">398</div><div class="cl">11 月月销样本</div></div>
+        <div><div class="cv num">36</div><div class="cl">评论（快照 38）</div></div>
+        <div><div class="cv num">4.2</div><div class="cl">评分</div></div>
+        <div><div class="cv num">78</div><div class="cl">LQS 页面质量分</div></div>
+        <div><div class="cv num">¥128/日</div><div class="cl">30 粒 · 1 日单价约</div></div>
+      </div>
+      <div class="comp-cols">
+        <div>
+          <h4>靠什么卖到 ¥3,500+</h4>
+          <p>大牌＋<span class="jp">機能性表示食品</span>（届出番号 K647 明示）＋<b>有胞子性乳酸菌 SANK70258 菌株名与 1億個菌数、HMPA 23mg 双成分全公开</b>——「菌株名＋菌数＋届出番号」三公开，是中高价新品的入场券写法。</p>
+          <h4 style="margin-top:14px">弱点</h4>
+          <p>流量全靠邻接大牌词借量（<span class="jp">ターミナリアファースト</span>占 31.4%、<span class="jp">カロリミット</span> 17.2%），自有词未起；首月冲量后第三个月已回落，评论仅 36 条。</p>
+        </div>
+        <div>
+          <h4>父体月销样本（2026-09～11）</h4>
+          <div class="trend" data-trend="667,667,398" data-labels="9月,10月,11月"></div>
+          <p class="small">首月即 667 件（大牌＋届出＋借量），但借量不可持续，评论积累速度决定生死。</p>
+        </div>
+      </div>
+      <div class="takeaway"><b>DURSI 借鉴</b>：三公开已是入场券；我们没有品牌借力，更要靠酪酸菌低价精准词（¥81）自建流量，Vine＋请求评论前置排满。</div>
+    </article>
+
+    <article class="comp">
+      <div class="comp-head"><span class="rank">RANK 19 · 前30</span><span class="badge good">准新品快速爬坡 · 正面样本</span></div>
+      <h3><span class="jp">さよならグルテン</span>（再见麸质 · 麸质分解乳酸菌）</h3>
+      <div class="asin">B0GVMFNRTY · 2026-04 上架（约 8 个月）· 无优惠券</div>
+      <div class="comp-stats">
+        <div><div class="cv num">¥3,546</div><div class="cl">11 月均价（快照 ¥3,582）</div></div>
+        <div><div class="cv num">1,330</div><div class="cl">11 月月销样本</div></div>
+        <div><div class="cv num">36</div><div class="cl">评论（详情快照 91）</div></div>
+        <div><div class="cv num">4.7</div><div class="cl">评分（快照 4.6）</div></div>
+        <div><div class="cv num">92</div><div class="cl">LQS 页面质量分</div></div>
+        <div><div class="cv num">¥236/日</div><div class="cl">45 粒 15 日分 · 1 日 3 粒</div></div>
+      </div>
+      <div class="comp-cols">
+        <div>
+          <h4>靠什么卖到 ¥3,500+</h4>
+          <p>不打「<span class="jp">腸活</span>」大词，打「<span class="jp">グルテン分解</span>」新场景（<span class="jp">パン／パスタ／ラーメンを我慢しない</span>，面包意面拉面不用忍）；<b>菌株名 Dglu-MB0601／Dglu-GLU70 明示＋500mg 配合量＋日韓特許 11 種＋最大 70% 分解</b>，原料数据注记齐全。流量词全是邻接池借量（<span class="jp">コラテイン、賢者の食卓、カロリミット、ダイエットサプリ</span>，广告位 13–34 名在投）。</p>
+          <h4 style="margin-top:14px">弱点</h4>
+          <p>15 日分短周期、复购成本高；「<span class="jp">世界初／最大70%</span>」宣称合规风险自担；麸质敏感场景池天花板未知。</p>
+        </div>
+        <div>
+          <h4>父体月销样本（2026-04～11）</h4>
+          <div class="trend" data-trend="80,351,459,960,1220,1526,1526,1330" data-labels="4月,5月,6月,7月,8月,9月,10月,11月"></div>
+          <p class="small">8 个月冲进前 20，爬坡极陡——新场景切入比大词正面战起量快。</p>
+        </div>
+      </div>
+      <div class="takeaway"><b>DURSI 借鉴</b>：菌株名＋配合量＋专利／依据注记的全公开写法与我们同构，且已被验证能卖高价；文案层可预埋第二场景（如外食／旅行）作增长期储备。</div>
+    </article>
+
+    <article class="comp">
+      <div class="comp-head"><span class="rank">RANK 24 · 前30</span><span class="badge mid">与推荐定位最接近 · 直接对标</span><span class="badge bad">衰退中</span></div>
+      <h3><span class="jp">NICORIO ラクビプレミアム</span>（酪酸菌＋HMPA）</h3>
+      <div class="asin">B0BHJ3ZNCQ · 2022-09 上架 · 機能性表示食品 · 无优惠券</div>
+      <div class="comp-stats">
+        <div><div class="cv num">¥4,080</div><div class="cl">11 月均价（快照同）</div></div>
+        <div><div class="cv num">1,201</div><div class="cl">11 月月销样本</div></div>
+        <div><div class="cv num">275</div><div class="cl">评论（详情 1,480，父体口径）</div></div>
+        <div><div class="cv num">3.8</div><div class="cl">评分</div></div>
+        <div><div class="cv num">90</div><div class="cl">LQS 页面质量分</div></div>
+        <div><div class="cv num">¥132/日</div><div class="cl">31 粒 · 1 日 1 粒</div></div>
+      </div>
+      <div class="comp-cols">
+        <div>
+          <h4>靠什么卖到 ¥3,500+</h4>
+          <p><span class="jp">機能性表示食品</span>（酪酸菌＋HMPA「<span class="jp">日本初</span>」）＋品牌与定期便存量。酪酸菌＋届出＋¥4,080 的组合被验证过量级，2026-04 峰值月销样本 5,166。</p>
+          <h4 style="margin-top:14px">弱点</h4>
+          <p>评分 3.8；<b>菌数不公开</b>（只讲 HMPA 与专利乳酸菌名）；站内流量近乎枯竭（酪酸菌自然位 69、<span class="jp">腸内環境</span> 67，流量占比约 0）；2026-10 已开新 ASIN 变体（¥3,433，rank66），疑似换链接／降价自救。</p>
+        </div>
+        <div>
+          <h4>父体月销样本（2026-01～11）</h4>
+          <div class="trend" data-trend="3138,2806,3245,5166,3989,3065,2479,2286,2074,2089,1201" data-labels="1月,2月,3月,4月,5月,6月,7月,8月,9月,10月,11月" data-tone="down"></div>
+          <p class="small">峰值 5,166 → 11 月 1,201，「届出＋品牌」护城河挡不住衰退。</p>
+        </div>
+      </div>
+      <div class="takeaway"><b>DURSI 借鉴／避开</b>：菌数口径全公开正是它没做、我们可以打的点；它的衰退也提醒，中高价酪酸菌的生命周期管理（变体／定期便／评论维护）要提前设计，立项时同步规划。</div>
+    </article>
+
+    <article class="comp">
+      <div class="comp-head"><span class="rank">RANK 34 · 中30</span><span class="badge good">全公开打法 · 长青样本</span></div>
+      <h3><span class="jp">サンテ研究所 ラクトフローラ シナジー</span></h3>
+      <div class="asin">B0BGGWW19F · 2022-09 上架 · 无优惠券</div>
+      <div class="comp-stats">
+        <div><div class="cv num">¥4,191</div><div class="cl">11 月均价（快照 ¥4,980）</div></div>
+        <div><div class="cv num">867</div><div class="cl">11 月月销样本</div></div>
+        <div><div class="cv num">145</div><div class="cl">评论（快照 261）</div></div>
+        <div><div class="cv num">4.4</div><div class="cl">评分</div></div>
+        <div><div class="cv num">76</div><div class="cl">LQS 页面质量分</div></div>
+        <div><div class="cv num">30 粒</div><div class="cl">1 日 1–2 粒 · 腸溶性カプセル</div></div>
+      </div>
+      <div class="comp-cols">
+        <div>
+          <h4>靠什么卖到 ¥3,500+</h4>
+          <p>人群极窄（妊活／<span class="jp">膣由来ラクトバチルス</span> 4 種）＋<b>成分硬指标（ラクトフェリン純度 95% 以上・150mg）</b>＋<span class="jp">腸溶性カプセル</span>＋医学博士監修＋医療機関取扱。流量靠<span class="jp">ラクトフェリン</span>（占比 23.6%）与<span class="jp">ラクトバチルス</span>（广告位 6）精准收割。</p>
+          <h4 style="margin-top:14px">弱点</h4>
+          <p>LQS 76 页面粗糙；原産国 NZ／デンマーク，与「日本製」叙事无缘；人群天花板低。</p>
+        </div>
+        <div>
+          <h4>父体月销样本（2026-01～11）</h4>
+          <div class="trend" data-trend="891,1059,981,879,881,879,670,753,914,914,867" data-labels="1月,2月,3月,4月,5月,6月,7月,8月,9月,10月,11月"></div>
+          <p class="small">常年 670–1,059 稳定带，¥4,000+ 价位守了四年。</p>
+        </div>
+      </div>
+      <div class="takeaway"><b>DURSI 借鉴</b>：纯度／配合量硬指标＋窄人群＋专业背书能守高价；我们的菌株菌数全公开是同一语言，且人群面比妊活宽得多。</div>
+    </article>
+
+    <article class="comp">
+      <div class="comp-head"><span class="rank">RANK 54 · 中30</span><span class="badge bad">高价新品 · 反面样本</span></div>
+      <h3><span class="jp">快腸ハニー</span>（蜂蜜＋黑姜＋有胞子性乳酸菌）</h3>
+      <div class="asin">B0GCMZNF76 · 约 2025-12 末～2026-01 上架 · 无优惠券</div>
+      <div class="comp-stats">
+        <div><div class="cv num">¥4,980</div><div class="cl">11 月均价（快照同）</div></div>
+        <div><div class="cv num">522</div><div class="cl">11 月月销样本</div></div>
+        <div><div class="cv num">102</div><div class="cl">评论（快照 104）</div></div>
+        <div><div class="cv num">2.7</div><div class="cl">评分（快照 2.9）</div></div>
+        <div><div class="cv num">65</div><div class="cl">LQS 页面质量分</div></div>
+        <div><div class="cv num">¥332/日</div><div class="cl">15 粒 15 日分 · 五品最高</div></div>
+      </div>
+      <div class="comp-cols">
+        <div>
+          <h4>靠什么起量</h4>
+          <p>「<span class="jp">はちみつ＋ブラックジンジャー＋有胞子性乳酸菌</span>」素材堆叠，靠<span class="jp">腸活サプリ／腸活</span>自然位（38／90）与邻接词借量，5 月峰值 815。但<b>菌数菌株全不公开</b>，无硬指标托底。</p>
+          <h4 style="margin-top:14px">弱点</h4>
+          <p>评分崩到 2.7 后量级回落至 400–500 带。¥4,980＋15 日分＋无硬指标＝评分崩盘模板。</p>
+        </div>
+        <div>
+          <h4>父体月销样本（2026-02～11）</h4>
+          <div class="trend" data-trend="578,230,672,815,722,543,244,392,392,522" data-labels="2月,3月,4月,5月,6月,7月,8月,9月,10月,11月" data-tone="bad"></div>
+          <p class="small">借量起量、评分崩盘后回落——高价必须有可验证的成分事实，否则评论区先死。</p>
+        </div>
+      </div>
+      <div class="takeaway warn"><b>DURSI 避开</b>：不做素材堆叠式高价；1 日单价 ¥332 远超健康带（¥130–240），15 日分短周期也不要学。</div>
+    </article>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h3>对选品建议的四条修正</h3>
+    <ul class="tight">
+      <li><b>定位不变，证据加强</b>：五品中三品（グルテン／サンテ／Svelty）靠菌株名或纯度硬指标守住高价，一品无硬指标评分崩盘，一品有届出无菌数公开而衰退——「菌株＋菌数口径全公开」从差异化选项升级为中高价入场券。</li>
+      <li><b>价格带微调</b>：五品 1 日单价 ¥128–332，健康带在 ¥130–240。DURSI 1 日 2 粒 60 粒 30 日分，¥4,480 对应 1 日约 ¥149，与 NICORIO／サンテ同带；¥4,980（¥166/日）仍在健康带内。维持 ¥3,980–4,980，首选 ¥4,480。</li>
+      <li><b>冷启动预期下修</b>：中高价新品首月量级 400–670 件（有大牌／借量加持），无品牌借力的 DURSI 首月 100–300 件预期不变；评论积累是关键变量（Svelty 3 个月 36 条、グルテン 8 个月 91 条），Vine＋请求评论前置排满。</li>
+      <li><b>新增风险</b>：NICORIO 衰退曲线说明酪酸菌中高价品有 3–4 年生命周期压力，立项时同步规划变体矩阵与定期便；グルテン证明「新场景 &gt; 大词」，预埋第二场景作增长储备。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="recommend">
+  <div class="sec-head"><span class="sec-no">07</span><h2>选品建议：把「全公开」打到菌数上</h2></div>
+  <p class="sec-sub">头部标题兆個／億個大字报泛滥，但菌株与口径很少写清——这是可打的信任差，也是 DURSI 三品验证过的语言。</p>
+  <div class="spec">
+    <div class="card spec">
+      <table>
+        <tr><td>定位</td><td><span class="jp">酪酸菌 × ビフィズス菌 × 食物繊維</span> 合生元型复方胶囊；菌株名与菌数（製造時／賞味期限時口径）全公开，配合量全公开，GMP 日本制</td></tr>
+        <tr><td>剂型规格</td><td>耐酸性／腸溶性カプセル，1 日 2 粒、30 日分 60 粒，与现有三品同规格，供应链与包装体系复用。粉末／グミ不做</td></tr>
+        <tr><td>价格带</td><td><b>¥3,980–4,980</b>（首选 ¥4,480 与 Restore 同价锚，或 ¥4,980 拉开品质感）。避开 ¥2,000–3,500 凹陷带；不与ビフィラル ¥1,200–1,700 正面比价。定期便／まとめ買い可作后续</td></tr>
+        <tr><td>核心词</td><td>精准主投<span class="jp">酪酸菌</span>（¥81）、<span class="jp">酪酸菌 サプリ</span>（¥306）、<span class="jp">腸内環境</span>（¥64）；词组收<span class="jp">腸活 サプリ、乳酸菌 サプリ</span>；<span class="jp">腸活</span>（¥600）、<span class="jp">ビフィズス菌 サプリ</span>（¥639）只观察／低价词组。<span class="jp">イヌリン</span>只做商品定向与宽泛试探</td></tr>
+        <tr><td>差异化</td><td>① 菌株名＋菌数＋口径三公开（对「兆個」大字报）；② 酪酸菌（宮入菌系）＋ビフィズス菌＋乳酸菌三菌复方＋オリゴ糖／イヌリン；③ 耐酸性カプセル「生きて届く」工艺叙事（需工厂数据支撑）；④ 与 Morning／Restore 的朝夜＋腸活组合装潜力（现有用户交叉）</td></tr>
+        <tr><td>预期量级</td><td>样本口径参照：类目 Top50 门槛月销约 590 件，Top20 约 1,300 件，中高价带（¥3,500+）头部 ASIN 月销 600–1,800 件。冷启动现实目标：评论 100 条前月销 100–300 件，站稳后 500–1,000 件带</td></tr>
+      </table>
+    </div>
+    <div class="card calc" id="calc">
+      <h3>广告经济性粗算</h3>
+      <p class="small">按「单均广告成本 ＝ 精准 PPC ÷ 购买率」粗算（购买率为词级样本值，非本品转化率承诺）。点词切换，或拖动调整。</p>
+      <div class="preset" id="calcPresets">
+        <button class="on" data-ppc="81" data-rate="3.64">酪酸菌 ¥81</button>
+        <button data-ppc="306" data-rate="4.08">酪酸菌サプリ ¥306</button>
+        <button data-ppc="490" data-rate="4.36">乳酸菌サプリ ¥490</button>
+        <button data-ppc="600" data-rate="3.84">腸活 ¥600</button>
+      </div>
+      <label>售价 <span class="num" id="priceVal">¥4,480</span></label>
+      <input type="range" id="price" min="1280" max="5980" step="100" value="4480">
+      <label>精准 PPC <span class="num" id="ppcVal">¥81</span></label>
+      <input type="range" id="ppc" min="30" max="800" step="1" value="81">
+      <label>购买率 <span class="num" id="rateVal">3.64%</span></label>
+      <input type="range" id="rate" min="1" max="8" step="0.01" value="3.64">
+      <div class="out">
+        <div><div class="ov num" id="cpa">¥2,225</div><div class="ol">单均广告成本（粗算）</div></div>
+        <div><div class="ov num" id="ratio">49.7%</div><div class="ol">占售价比例</div></div>
+      </div>
+      <p class="small" id="calcNote" style="margin-top:12px"></p>
+    </div>
+  </div>
+</section>
+
+<section id="risks">
+  <div class="sec-head"><span class="sec-no">08</span><h2>风险与合规</h2></div>
+  <div class="risk">
+    <div class="card">
+      <h3>四条风险</h3>
+      <ul class="tight">
+        <li><b>品类降温</b>：需求 −17%/年，靠定位不靠风口。</li>
+        <li><b>心智已被占</b>：ビフィラル已占酪酸菌心智且在升级機能性表示，中高价差异化必须在菌株／口径／品质感上真拉开，不能只贵。</li>
+        <li><b>宣称合规</b>：菌数表记与功效宣称是雷区（见右）。</li>
+        <li><b>活菌保证是底线</b>：活菌稳定性与賞味期限内菌数保证需工厂 COA，这是「全公开」承诺的底线，先核实再立项。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>合规提示（常识层，非法律意见）</h3>
+      <ul class="tight">
+        <li>普通食品不得宣称整腸・便秘改善等功效；「<span class="jp">腸内環境を整える</span>」类表述在普通食品上风险高，头部普通食品多用成分事实＋场景描写。</li>
+        <li><span class="jp">機能性表示食品</span>需届出（受理约 60 日＋α、需科学依据与菌株对应文献），ビフィラル／ラクビプレミアム／フジッコ善玉菌のチカラ已走此路；是否届出是立项级决策，建议二期评估、一期按普通食品口径设计文案。</li>
+        <li>菌数表记须标明口径（製造時 or 賞味期限時）；「<span class="jp">生きたまま届く</span>」需耐酸性等依据；菌株名使用涉及保有方授权（如宮入菌、プラズマ乳酸菌均为专有）。</li>
+        <li>医薬品整腸剤宣称（便秘・軟便等）不可借用；指定医薬部外品（如ラクトロン錠）是另一条资质线，不建议。</li>
+        <li>立项前请龍太确认菌株来源授权、工厂活菌保证数据，并咨询行政书士。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="verdict" style="margin-top:16px">
+    <div class="v-label">下一步（立项前核实三件事）</div>
+    <div class="v-main" style="font-size:clamp(18px,2.6vw,23px)">菌株授权 · 工厂活菌 COA · 行政书士合规确认</div>
+    <p>三件都过，再定配方与菌数口径；届出機能性表示食品与否留作二期决策。一期按普通食品口径设计文案，卖点只讲成分事实、菌株菌数公开与生活场景。</p>
+  </div>
+</section>
+
+<footer>
+  数据来源：卖家精灵 MCP（JP 站）2026-12-21 两轮查询，关键词 2026-11 快照、类目近 30 天窗口（2026-11-22～12-21）；竞品深挖为类目销量榜 2026-11 归档月、流量词近 30 天（2026-11-21～12-21）、趋势为父体月销样本（2026-12 未完月不纳入图表），上架时长为代理字段近似。全部为第三方样本估算，非 Amazon 官方全量；价格为数据库快照价、滞后前台。合规部分为运营常识层提示，不构成法律意见。
+</footer>
+</div>
+
+<script>
+var KW=[
+ {n:"ビオスリー",sub:"品牌",g:"brand",vol:76503,rate:8.34,ppc:87,phrase:81,prod:156,price:2219,rev:12477,tag:"bad",tagT:"OTC"},
+ {n:"ビオフェルミン",sub:"品牌",g:"brand",vol:70629,rate:5.16,ppc:107,phrase:116,prod:230,price:2680,rev:8358,tag:"bad",tagT:"OTC"},
+ {n:"整腸剤",sub:"整肠药",g:"brand",vol:43434,rate:4.45,ppc:105,phrase:69,prod:336,price:1599,rev:10775,tag:"bad",tagT:"禁区"},
+ {n:"イヌリン",sub:"菊粉",g:"niche",vol:39008,rate:7.28,ppc:150,phrase:49,prod:547,price:1109,rev:2808,tag:"mid",tagT:"邻接池"},
+ {n:"乳酸菌",g:"core",vol:15996,rate:2.96,ppc:323,phrase:442,prod:9178,price:1484,rev:304},
+ {n:"乳酸菌 サプリ",g:"core",vol:13502,rate:4.36,ppc:490,phrase:445,prod:1884,price:1293,rev:304},
+ {n:"ミヤリサン",sub:"品牌·酪酸菌OTC",g:"brand",vol:12964,rate:6.57,ppc:92,phrase:44,prod:104,price:5664,rev:2511,tag:"bad",tagT:"OTC"},
+ {n:"ラクトフェリン",sub:"乳铁蛋白",g:"strain",vol:12909,rate:3.88,ppc:539,phrase:null,prod:359,price:2653,rev:269},
+ {n:"腸活",sub:"肠道养护",g:"core",vol:12167,rate:3.84,ppc:600,phrase:445,prod:3935,price:1484,rev:1004,tag:"bad",tagT:"词贵"},
+ {n:"ビフィズス菌",sub:"双歧杆菌",g:"strain",vol:9519,rate:3.77,ppc:517,phrase:219,prod:1477,price:1293,rev:304},
+ {n:"プラズマ乳酸菌",sub:"キリン专有",g:"strain",vol:8830,rate:2.76,ppc:170,phrase:null,prod:367,price:3286,rev:506,tag:"bad",tagT:"专有菌株"},
+ {n:"腸活 サプリ",g:"core",vol:8748,rate:2.97,ppc:311,phrase:310,prod:1013,price:1484,rev:2644},
+ {n:"ロイテリ菌",sub:"罗伊氏乳杆菌",g:"strain",vol:7141,rate:4.28,ppc:168,phrase:null,prod:277,price:989,rev:413,tag:"mid",tagT:"口腔向"},
+ {n:"酪酸菌",sub:"丁酸菌",g:"strain",vol:6996,rate:3.64,ppc:81,phrase:97,prod:766,price:1960,rev:523,tag:"good",tagT:"主攻",hot:1},
+ {n:"妊活 サプリ",sub:"备孕",g:"niche",vol:6015,rate:2.98,ppc:1000,phrase:null,prod:982,price:4998,rev:300,tag:"bad",tagT:"竞价最高"},
+ {n:"プロバイオティクス",sub:"益生菌",g:"core",vol:5970,rate:3.64,ppc:571,phrase:325,prod:849,price:1484,rev:438},
+ {n:"ビフィズス菌 サプリ",g:"strain",vol:3654,rate:3.77,ppc:639,phrase:445,prod:1018,price:1280,rev:304,tag:"bad",tagT:"词贵"},
+ {n:"腸内環境",sub:"肠内环境",g:"core",vol:3559,rate:2.91,ppc:64,phrase:46,prod:579,price:1484,rev:2644,tag:"good",tagT:"洼地",hot:1},
+ {n:"免疫ケア サプリ",g:"niche",vol:3316,rate:2.88,ppc:724,phrase:null,prod:425,price:1980,rev:316,tag:"bad",tagT:"双巨头"},
+ {n:"酪酸菌 サプリ",g:"strain",vol:3208,rate:4.08,ppc:306,phrase:247,prod:704,price:1293,rev:38,tag:"good",tagT:"购买率4.08%",hot:1},
+ {n:"子供 サプリ",sub:"儿童",g:"niche",vol:2514,rate:3.22,ppc:198,phrase:null,prod:573,price:2224,rev:907,tag:"bad",tagT:"避开"},
+ {n:"フェムケア サプリ",g:"niche",vol:1978,rate:3.51,ppc:493,phrase:null,prod:278,price:1960,rev:64},
+ {n:"便秘 サプリ",g:"niche",vol:1739,rate:2.93,ppc:383,phrase:277,prod:888,price:1484,rev:2387},
+ {n:"腸内フローラ",sub:"肠道菌群",g:"core",vol:1441,rate:1.56,ppc:15,phrase:20,prod:1225,price:14850,rev:191,note:"均价被检测套装拉高"},
+ {n:"善玉菌",sub:"有益菌",g:"core",vol:1184,rate:2.08,ppc:301,phrase:257,prod:639,price:2040,rev:304},
+ {n:"整腸",g:"core",vol:936,rate:3.20,ppc:62,phrase:64,prod:317,price:1599,rev:10775,tag:"mid",tagT:"指向OTC"},
+ {n:"デリケートゾーン サプリ",sub:"女性私密",g:"niche",vol:711,rate:3.68,ppc:439,phrase:null,prod:165,price:1980,rev:192,tag:"mid",tagT:"量太小"}
+];
+function fmt(n){return n.toLocaleString("en-US")}
+function renderKW(f){
+  var max=76503,html="";
+  KW.filter(function(k){return f==="all"||k.g===f}).forEach(function(k){
+    var w=Math.max(1.2,k.vol/max*100);
+    var ppcCls=k.ppc<=110?"cheap":(k.ppc>=490?"exp":"");
+    html+='<div class="kw-row'+(k.hot?" hot":"")+'">'
+      +'<div class="kw-name"><span class="jp">'+k.n+'</span>'
+      +(k.sub?' <span class="kw-meta">'+k.sub+'</span>':"")
+      +(k.tag?' <span class="tag '+k.tag+'">'+k.tagT+'</span>':"")+'</div>'
+      +'<div class="kw-bar"><div class="bar-track"><div class="bar-fill'+(k.hot?"":(k.g==="brand"?" red":""))+'" style="width:'+w+'%"></div></div><span class="num">'+fmt(k.vol)+'</span></div>'
+      +'<div class="kw-ppc"><span class="ppc '+ppcCls+'">¥'+fmt(k.ppc)+'</span><div class="kw-meta">词组 '+(k.phrase?"¥"+k.phrase:"—")+'</div></div>'
+      +'<div class="kw-rate num">'+k.rate.toFixed(2)+'%<div class="kw-meta">购买率 · 均评论 '+fmt(k.rev)+'</div></div>'
+      +'<div class="kw-prod kw-meta">'+fmt(k.prod)+' 个商品<br>词均价 ¥'+fmt(k.price)+(k.note?"<br>"+k.note:"")+'</div>'
+      +'</div>';
+  });
+  document.getElementById("kwList").innerHTML=html;
+}
+renderKW("all");
+document.getElementById("kwFilters").addEventListener("click",function(e){
+  if(e.target.tagName!=="BUTTON")return;
+  var bs=this.querySelectorAll("button");
+  for(var i=0;i<bs.length;i++)bs[i].classList.remove("on");
+  e.target.classList.add("on");renderKW(e.target.dataset.f);
+});
+
+function bars(el,data,max,unit){
+  var html="";
+  data.forEach(function(d){
+    html+='<div class="bar-row"><div class="bl jp">'+d[0]+'</div><div class="bar-track"><div class="bar-fill '+(d[2]||"")+'" style="width:'+Math.max(2,d[1]/max*100)+'%"></div></div><div class="bv">'+unit(d[1])+'</div></div>';
+  });
+  document.getElementById(el).innerHTML=html;
+}
+bars("ppcBars",[["腸内環境",64,""],["酪酸菌",81,""],["酪酸菌 サプリ",306,"amber"],["乳酸菌 サプリ",490,"red"],["ビフィズス菌",517,"red"],["腸活",600,"red"],["ビフィズス菌 サプリ",639,"red"],["免疫ケア サプリ",724,"red"]],724,function(v){return "¥"+v});
+bars("trendBars",[["2024 年均",16580,"blue"],["2025 年均",16268,"blue"],["2026 年 1–11 月均",13530,"red"]],16580,function(v){return fmt(v)+" /月"});
+bars("brandBars",[["悩み解決ラボ",37.7,"red"],["iMUSE／キリン",7.2,"amber"],["ロイテリ菌の美息フローラ",4.3,""],["ファンケル",4.0,""],["DHC",2.9,""],["新日本ヘルス",2.4,""],["サンテ研究所",2.1,""],["天藤製薬",2.0,""],["フジッコ",1.6,""],["タイヨーラボ",1.5,""]],37.7,function(v){return v+"%"});
+
+var SEG=[
+ ["OTC 整腸剤","整腸剤月搜 43,434，品牌词合计 14.7 万","品牌集中 97.4%，头部评论 6,831","红海禁区","no"],
+ ["酪酸菌复方（＋双歧杆菌／低聚糖）","酪酸菌 6,996／精准 ¥81；酪酸菌サプリ购买率 4.08%","ビフィラル占位但低价打法；中高价空位","推荐主攻","go"],
+ ["ビフィズス菌単体","月搜 9,519／精准 ¥517","子类目品牌集中 81.1%，新品占比 0.7%","作复方成分","mid"],
+ ["免疫ケア乳酸菌","免疫ケア サプリ 3,316／精准 ¥724","キリン＋FANCL 双巨头、专有菌株","避开","no"],
+ ["ロイテリ菌口腔","月搜 7,141／精准 ¥168","バイオガイア＋美息フローラ，含片剂型","与胶囊线不合","no"],
+ ["女性デリケート／フェムケア","月搜 711–1,978","头部月销 1,000–1,500，评论门槛低","副定位／第二款","mid"],
+ ["子供（グミ／タブレット）","子供 サプリ 2,514，均评论 907","iMUSE ムテキッズ等大牌＋安全舆论","避开","no"],
+ ["食物繊維／イヌリン邻接","イヌリン 39,008／购买率 7.28%","粉末大包装低价为主","作配方成分","mid"],
+ ["ラクトフェリン","月搜 12,909／精准 ¥539","サンテ研究所中高价占位","加分成分","mid"]
+];
+document.getElementById("matrix").innerHTML=SEG.map(function(s){
+  return '<div class="m-row"><div class="m-name jp">'+s[0]+'</div><div class="m-cell"><b style="color:var(--ink)">需求</b>　'+s[1]+'</div><div class="m-cell"><b style="color:var(--ink)">供给／门槛</b>　'+s[2]+'</div><div class="judge '+s[4]+'">'+s[3]+'</div></div>';
+}).join("");
+
+var price=document.getElementById("price"),ppc=document.getElementById("ppc"),rate=document.getElementById("rate");
+function calc(){
+  var p=+price.value,c=+ppc.value,r=+rate.value;
+  document.getElementById("priceVal").textContent="¥"+fmt(p);
+  document.getElementById("ppcVal").textContent="¥"+fmt(c);
+  document.getElementById("rateVal").textContent=r.toFixed(2)+"%";
+  var cpa=c/(r/100),ratio=cpa/p*100;
+  document.getElementById("cpa").textContent="¥"+fmt(Math.round(cpa));
+  document.getElementById("ratio").textContent=ratio.toFixed(1)+"%";
+  document.getElementById("calcNote").textContent=
+    ratio>=100?"单均广告成本已超过售价——这个词×这个价位，广告账算不过来。":
+    ratio>=50?"广告占售价过半，还没算产品、物流与平台费，靠这个词冷启动很吃力，需靠词组／关联流量与复购摊薄。":
+    "广告占比进入可讨论区间——仍需叠加产品与平台成本，并以本品实际转化率复核。";
+}
+[price,ppc,rate].forEach(function(el){el.addEventListener("input",function(){
+  document.querySelectorAll("#calcPresets button").forEach(function(b){b.classList.remove("on")});calc();
+
+})});
+document.getElementById("calcPresets").addEventListener("click",function(e){
+  if(e.target.tagName!=="BUTTON")return;
+  this.querySelectorAll("button").forEach(function(b){b.classList.remove("on")});
+  e.target.classList.add("on");
+  ppc.value=e.target.dataset.ppc;rate.value=e.target.dataset.rate;calc();
+});
+calc();
+document.querySelectorAll(".trend").forEach(function(el){
+  var vals=el.dataset.trend.split(",").map(Number);
+  var labels=el.dataset.labels.split(",");
+  var max=Math.max.apply(null,vals),tone=el.dataset.tone||"";
+  el.innerHTML=vals.map(function(v,i){
+    return '<div class="'+tone+'" style="height:'+Math.max(4,v/max*100)+'%" title="'+labels[i]+' '+fmt(v)+' 件（样本）"></div>';
+  }).join("");
+  var x=document.createElement("div");x.className="trend-x";
+  x.innerHTML=labels.map(function(l){return "<span>"+l+"</span>"}).join("");
+  el.parentNode.insertBefore(x,el.nextSibling);
+});
+
+</script>
+</body>
+</html>
